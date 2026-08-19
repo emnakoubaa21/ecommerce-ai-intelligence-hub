@@ -1,0 +1,12 @@
+# Configure automatiquement Prometheus comme source de données dans Grafana
+# au démarrage -- évite de le faire manuellement dans l'interface à chaque
+# fois que les conteneurs sont recréés.
+apiVersion: 1
+
+datasources:
+  - name: Prometheus
+    type: prometheus
+    access: proxy
+    url: http://prometheus:9090
+    isDefault: true
+    editable: true

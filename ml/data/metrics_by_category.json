@@ -1,0 +1,44 @@
+{
+  "bureautique": {
+    "mae_cv": 2.459905421455701,
+    "n_samples": 480,
+    "mean_price": 4.873729166666667,
+    "pct_error": 50.47275581663324,
+    "model_name": "XGBoost"
+  },
+  "casques_ecouteurs": {
+    "mae_cv": 126.0453091022277,
+    "n_samples": 433,
+    "mean_price": 171.84665127020787,
+    "pct_error": 73.34755037154424,
+    "model_name": "RandomForest"
+  },
+  "climatisation": {
+    "mae_cv": 1264.2585168576759,
+    "n_samples": 73,
+    "mean_price": 3285.794520547945,
+    "pct_error": 38.476493552824046,
+    "model_name": "RandomForest"
+  },
+  "electromenager": {
+    "mae_cv": 302.34041443384774,
+    "n_samples": 480,
+    "mean_price": 862.901875,
+    "pct_error": 35.037635586763294,
+    "model_name": "RandomForest"
+  },
+  "ordinateurs_portables": {
+    "mae_cv": 303.1642323811849,
+    "n_samples": 480,
+    "mean_price": 2227.9791666666665,
+    "pct_error": 13.60713946148591,
+    "model_name": "XGBoost"
+  },
+  "smartphones": {
+    "mae_cv": 940.5339549692668,
+    "n_samples": 309,
+    "mean_price": 1592.8187702265373,
+    "pct_error": 59.04839725334855,
+    "model_name": "RandomForest"
+  }
+}

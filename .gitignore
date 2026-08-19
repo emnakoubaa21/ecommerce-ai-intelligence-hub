@@ -1,0 +1,35 @@
+# Environnements virtuels Python
+venv/
+env/
+ENV/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets -- NE JAMAIS committer de vraies clés API
+.env
+*.env
+!.env.example
+
+# Modèle fine-tuné -- trop volumineux pour Git classique (>100 Mo),
+# voir README pour comment le régénérer via le notebook Kaggle
+finetune/mistral-ecommerce-lora-final/
+finetune/model/
+
+# Fichiers de debug générés localement pendant le développement
+scraper/debug_page.html
+scraper/debug_product_page.html
+scraper/inspect_price.py
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs Docker/Grafana locaux (générés à l'exécution, pas du code)
+production/grafana-data/
